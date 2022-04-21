@@ -1,0 +1,5 @@
+ISST, founded on 26th October 2008, is the centre for [Sports Education India](https://www.isst.co.in). ISST is the first institute in INDIA providing courses in Sports Education & Sports Management Education. Modern sport covers a broad range of areas, be it ethics, medicine, technology, finance, law, education or sociology, to name a few.
+
+At the beginning of a new era, the sport is in urgent need of highly competent, well trained and experienced sports administrators. ISST with its modern course structure will provide a launchpad for those who wish to pursue a career in the field of sports.
+
+The “ISST” will have a unique network of multi-field expertise; it will develop and apply knowledge to the study of sports in connection with technology, management, medicine, biology, law, economics, logistics and sociology, to name just a few. ISST supports sports innovations, technology transfer and business development.
